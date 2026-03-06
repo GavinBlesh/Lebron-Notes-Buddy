@@ -1,0 +1,24 @@
+/*
+
+This CSS file will be included with your plugin, and
+available in the app when your plugin is enabled.
+
+If your plugin does not need CSS, delete this file.
+
+*/
+
+
+.is-locked {
+    filter: blur(500px);     
+    pointer-events: none;
+    user-select: none;
+}
+
+.is-locked::before {
+    content: "Locked Note";
+    position: aboslute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}

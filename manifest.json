@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-lock-plugin",
+	"name": "File Lock Plugin",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Allows users to lock files",
+	"author": "Gavin Blesh",
+	"isDesktopOnly": false
+}
